@@ -78,6 +78,7 @@ app_include_js = "/assets/mittal_customization/js/serial_no_batch_selector.js"
 # 	"methods": "mittal_customization.utils.jinja_methods",
 # 	"filters": "mittal_customization.utils.jinja_filters"
 # }
+jinja = {"methods": ["mittal_customization.mittal_customization.qr.qr_base64"]}
 
 # Installation
 # ------------
